@@ -1,0 +1,16 @@
+# Private keys - never commit
+secret.py
+keys.py
+*.key
+
+# Logs and recordings
+*.log
+story_log.txt
+
+# Python
+__pycache__/
+*.pyc
+
+# Generated audio / temp files
+*.wav
+/tmp/
